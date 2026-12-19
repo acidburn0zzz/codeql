@@ -39,8 +39,8 @@ balanced-match@^1.0.0:
   resolved balanced-match-1.0.0.tgz#89b4d199ab2bee49de164ea02b89ce462d71b767
 
 brace-expansion@^1.1.7:
-  version "1.1.8"
-  resolved brace-expansion-1.1.8.tgz#c07b211c7c952ec1f8efd51a77ef0d1d3990a292
+  version "1.1.22"
+  resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-1.1.22.tgz#82f87655acd0bae5c8a717bb0a81573e43ab42c0"
   dependencies:
     balanced-match "^1.0.0"
     concat-map "0.0.1"
@@ -86,8 +86,8 @@ concat-map@0.0.1:
   resolved concat-map-0.0.1.tgz#d8a96bd77fd68df7793a73036a3ba0d5405d477b
 
 diff@^3.2.0:
-  version "3.4.0"
-  resolved diff-3.4.0.tgz#b1d85507daf3964828de54b37d0d73ba67dda56c
+  version "3.5.1"
+  resolved "https://registry.yarnpkg.com/diff/-/diff-3.5.1.tgz#e7fae480379d2e944c68ff0f5e1c29b6e28c77ab"
 
 escape-string-regexp@^1.0.2, escape-string-regexp@^1.0.5:
   version "1.0.5"
@@ -142,15 +142,15 @@ js-tokens@^3.0.2:
   resolved js-tokens-3.0.2.tgz#9866df395102130e38f7f996bceb65443209c25b
 
 js-yaml@^3.7.0:
-  version "3.10.0"
-  resolved js-yaml-3.10.0.tgz#2e78441646bd4682e963f22b6e92823c309c62dc
+  version "3.15.3"
+  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-3.15.3.tgz#03657a64a63c779ecea31c2a9d737cb8a3dede87"
   dependencies:
     argparse "^1.0.7"
     esprima "^4.0.0"
 
 minimatch@^3.0.4:
-  version "3.0.4"
-  resolved minimatch-3.0.4.tgz#5166e286457f03306064be5497e8dbb0c3d32083
+  version "3.1.5"
+  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-3.1.5.tgz#580c88f8d5445f2bd6aa8f3cadefa0de79fbd69e"
   dependencies:
     brace-expansion "^1.1.7"
 
@@ -165,8 +165,8 @@ path-is-absolute@^1.0.0:
   resolved path-is-absolute-1.0.1.tgz#174b9268735534ffbc7ace6bf53a5a9e1b5c5f5f
 
 path-parse@^1.0.5:
-  version "1.0.5"
-  resolved path-parse-1.0.5.tgz#3c1adf871ea9cd6c9431b6ea2bd74a0ff055c4c1
+  version "1.0.7"
+  resolved "https://registry.yarnpkg.com/path-parse/-/path-parse-1.0.7.tgz#fbc114b60ca42b30d9daf5858e4bd68bbedb6735"
 
 resolve@^1.3.2:
   version "1.5.0"
